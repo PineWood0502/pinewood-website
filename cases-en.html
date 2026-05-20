@@ -1,0 +1,707 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pinewood Academy — Student Cases</title>
+  <meta name="description" content="Real student journeys: from a starting curiosity to a tangible academic output. See how Pinewood mentees walk a research / competition / application path of their own." />
+  <link rel="preload" href="styles.css" as="style">
+  <link rel="preload" href="cases.css" as="style">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="cases.css">
+</head>
+<body>
+
+<!-- nav -->
+<header class="nav">
+  <div class="nav__inner">
+    <a href="english.html" class="nav__logo" aria-label="Pinewood Academy">
+      <img src="assets/logo-original.png" alt="Pinewood Academy" />
+    </a>
+    <nav class="nav__links">
+      <a href="english.html#about">About</a>
+      <a href="english.html#programs">Programs</a>
+      <a href="cases-en.html" class="active">Cases</a>
+      <a href="english.html#faculty">Faculty</a>
+      <a href="english.html#contact" class="nav__cta">Contact →</a>
+      <div class="lang">
+        <a href="cases.html" class="lang__alt">中</a>
+        <span class="lang__cur">EN</span>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<a id="top"></a>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <p class="eyebrow">Cases · Student Journeys</p>
+    <h1 class="hero__title">
+      Their curiosity,<br/>
+      eventually, <span class="hl">took shape</span>.
+    </h1>
+    <p class="hero__sub">
+      Pinewood doesn't do cookie-cutter "packaging." Every student walks a path of their own —
+      from a starting curiosity to a faculty match to a tangible academic output.
+      Below are real-journey snapshots.
+    </p>
+    <div class="hero__stats">
+      <div><b>120+</b><span>Completed student journeys</span></div>
+      <div><b>50+</b><span>Subjects &amp; competition tracks</span></div>
+      <div><b>Top 30</b><span>Typical admission outcomes</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- FILTER -->
+<section class="filter">
+  <div class="container">
+    <div class="filter__row" data-group="direction">
+      <span class="filter__label">Direction</span>
+      <button class="chip active" data-filter="all">All</button>
+      <button class="chip" data-filter="humanities">Humanities · Social Sci</button>
+      <button class="chip" data-filter="stem">STEM</button>
+      <button class="chip" data-filter="business">Business</button>
+      <button class="chip" data-filter="law">Law</button>
+      <button class="chip" data-filter="art">Arts</button>
+    </div>
+    <div class="filter__row" data-group="stage">
+      <span class="filter__label">Stage</span>
+      <button class="chip active" data-filter="all">All</button>
+      <button class="chip" data-filter="high">High School</button>
+      <button class="chip" data-filter="ug">Undergrad</button>
+      <button class="chip" data-filter="grad">Graduate</button>
+      <span class="filter__count" id="count">Showing 30 / 30 cases</span>
+    </div>
+  </div>
+</section>
+
+<!-- CASES -->
+<section class="cases">
+  <div class="container">
+    <div class="cases__grid" id="grid">
+
+      <article class="case" data-direction="stem" data-stage="high">
+        <div class="case__top">
+          <div class="case__ava mint">L</div>
+          <div class="case__head">
+            <span class="case__code">Student L</span>
+            <span class="case__tag">Grade 12 · US BA — Computer Science</span>
+            <div class="case__pills"><span class="case__pill teal">Faculty 1:1</span><span class="case__pill">Competition</span></div>
+          </div>
+        </div>
+        <div class="case__body">
+          <h3 class="case__title">Detecting Bias in CN/EN News with BERT</h3>
+          <p class="case__desc">Combined NLP with sociological method to quantify cross-lingual media bias patterns; built a reusable framework for measurement.</p>
+          <div class="case__meta">
+            <span>Mentor · Johns Hopkins University, NLP</span>
+            <span class="peach">Output · 8 000-word paper · Faculty recommendation</span>
+          </div>
+        </div>
+        <div class="case__outcome">Paper accepted by an international student journal; admitted to East-Coast Top 30</div>
+      </article>
+
+      <article class="case case--peach" data-direction="humanities" data-stage="high">
+        <div class="case__top">
+          <div class="case__ava peach">W</div>
+          <div class="case__head">
+            <span class="case__code">Student W</span>
+            <span class="case__tag">Grade 11 · US BA — East Asian Studies</span>
+            <div class="case__pills"><span class="case__pill peach">Faculty 1:1</span></div>
+          </div>
+        </div>
+        <div class="case__body">
+          <h3 class="case__title">Female Body Politics in 1920s Shanghai Cinema</h3>
+          <p class="case__desc">Used primary Chinese film archives to trace the construction of women's urban image in Republican-era Shanghai, anchored by feminist theory.</p>
+          <div class="case__meta">
+            <span>Mentor · Brown University, East Asian Studies / Film</span>
+            <span class="peach">Output · 12 000-word draft · TCR submission candidate</span>
+          </div>
+        </div>
+        <div class="case__outcome">Paper advanced to The Concord Review's final review round</div>
+      </article>
+
+      <article class="case" data-direction="stem" data-stage="high">
+        <div class="case__top">
+          <div class="case__ava mint">M</div>
+          <div class="case__head">
+            <span class="case__code">Student M</span>
+            <span class="case__tag">Grade 12 · US BA — Physics / Engineering</span>
+            <div class="case__pills"><span class="case__pill teal">Custom Tutor</span><span class="case__pill">Competition</span></div>
+          </div>
+        </div>
+        <div class="case__body">
+          <h3 class="case__title">Topological Phase Transitions in 2D Materials</h3>
+          <p class="case__desc">After learning condensed-matter foundations, used Monte Carlo simulation to reproduce a recent <em>Phys. Rev.</em> paper's phase behavior.</p>
+          <div class="case__meta">
+            <span>Mentor · MIT, Condensed Matter Physics</span>
+            <span class="peach">Output · ISEF school selection finalist · Research report</span>
+          </div>
+        </div>
+        <div class="case__outcome">ISEF regional 2nd place; admitted to a West-Coast Top 20 engineering school</div>
+      </article>
+
+      <article class="case case--peach" data-direction="law" data-stage="high">
+        <div class="case__top">
+          <div class="case__ava peach">Z</div>
+          <div class="case__head">
+            <span class="case__code">Student Z</span>
+            <span class="case__tag">Grade 11 · UK BA — Law</span>
+            <div class="case__pills"><span class="case__pill peach">Faculty 1:1</span><span class="case__pill">Competition</span></div>
+          </div>
+        </div>
+        <div class="case__body">
+          <h3 class="case__title">The Limits of Consent: Privacy in the Digital Age</h3>
+          <p class="case__desc">Starting from Locke and Mill on liberty, argued how 'informed consent' fails in modern data governance — and proposed a reconstruction.</p>
+          <div class="case__meta">
+            <span>Mentor · Oxford, Legal Philosophy</span>
+            <span class="peach">Output · John Locke submission · Recommendation</span>
+          </div>
+        </div>
+        <div class="case__outcome">John Locke Essay Competition Shortlist; UCL Law admit</div>
+      </article>
+
+      <article class="case" data-direction="business" data-stage="high">
+        <div class="case__top">
+          <div class="case__ava mint">K</div>
+          <div class="case__head">
+            <span class="case__code">Student K</span>
+            <span class="case__tag">Grade 12 · US BA — Business / Finance</span>
+            <div class="case__pills"><span class="case__pill teal">Small Class</span><span class="case__pill">Custom Tutor</span></div>
+          </div>
+        </div>
+        <div class="case__body">
+          <h3 class="case__title">Localization Strategy for SE Asian E-Commerce Platforms</h3>
+          <p class="case__desc">Built a market-entry analysis grounded in Shopee / Lazada public filings and primary interviews.</p>
+          <div class="case__meta">
+            <span>Mentor · NYU Stern, International Business</span>
+            <span class="peach">Output · Business case report · Faculty endorsement</span>
+          </div>
+        </div>
+        <div class="case__outcome">Business school summer program admit; East-Coast Business Top 15</div>
+      </article>
+
+      <article class="case case--peach" data-direction="art" data-stage="high">
+        <div class="case__top">
+          <div class="case__ava peach">Y</div>
+          <div class="case__head">
+            <span class="case__code">Student Y</span>
+            <span class="case__tag">Grade 12 · US BA — Art History</span>
+            <div class="case__pills"><span class="case__pill peach">Faculty 1:1</span></div>
+          </div>
+        </div>
+        <div class="case__body">
+          <h3 class="case__title">Reclusion in Ming-Qing Literati Painting &amp; the Modern Spirit</h3>
+          <p class="case__desc">Read Bada Shanren alongside Chinese contemporary ink to reinterpret 'casual brushwork' in today's context.</p>
+          <div class="case__meta">
+            <span>Mentor · Harvard, East Asian Art History</span>
+            <span class="peach">Output · Curatorial notes + paper · Recommendation</span>
+          </div>
+        </div>
+        <div class="case__outcome">Admitted to Ivy League Art History</div>
+      </article>
+
+      <article class="case" data-direction="humanities" data-stage="ug">
+        <div class="case__top">
+          <div class="case__ava mint">B</div>
+          <div class="case__head">
+            <span class="case__code">Student B</span>
+            <span class="case__tag">Rising Junior · US Grad Political Science</span>
+            <div class="case__pills"><span class="case__pill teal">Faculty 1:1</span></div>
+          </div>
+        </div>
+        <div class="case__body">
+          <h3 class="case__title">Elite Strategies in Third-Wave Democratization</h3>
+          <p class="case__desc">Following Linz and Bickerton, compared regime transitions in three Eastern European states (1989–2004) and proposed a new typology.</p>
+          <div class="case__meta">
+            <span>Mentor · Cambridge, Comparative Politics</span>
+            <span class="peach">Output · Co-authored research draft · Recommendation</span>
+          </div>
+        </div>
+        <div class="case__outcome">Top 10 US / UK Political Science master's admits</div>
+      </article>
+
+      <article class="case case--peach" data-direction="stem" data-stage="grad">
+        <div class="case__top">
+          <div class="case__ava peach">C</div>
+          <div class="case__head">
+            <span class="case__code">Student C</span>
+            <span class="case__tag">Master's · Applying for PhD</span>
+            <div class="case__pills"><span class="case__pill peach">Faculty 1:1</span></div>
+          </div>
+        </div>
+        <div class="case__body">
+          <h3 class="case__title">RNA Editing for Early Breast-Cancer Diagnosis</h3>
+          <p class="case__desc">Independently completed a stretch of sequence analysis; with PhD mentor co-developed a Research Proposal for doctoral applications.</p>
+          <div class="case__meta">
+            <span>Mentor · UCLA, Genomics</span>
+            <span class="peach">Output · PhD RP · Faculty recommendation</span>
+          </div>
+        </div>
+        <div class="case__outcome">Fully funded PhD offers × 2</div>
+      </article>
+
+      <article class="case" data-direction="stem" data-stage="high">
+        <div class="case__top">
+          <div class="case__ava mint">D</div>
+          <div class="case__head">
+            <span class="case__code">Student D</span>
+            <span class="case__tag">Grade 12 · US BA — EE / CS</span>
+            <div class="case__pills"><span class="case__pill teal">Faculty 1:1</span><span class="case__pill">Competition</span></div>
+          </div>
+        </div>
+        <div class="case__body">
+          <h3 class="case__title">Smart Navigation Glasses for the Visually Impaired</h3>
+          <p class="case__desc">Built a low-cost wearable around YOLO real-time detection and bone-conduction feedback — self-managed hardware selection and on-device inference deployment.</p>
+          <div class="case__meta">
+            <span>Mentor · Stanford, Computer Vision</span>
+            <span class="peach">Output · Working prototype · Demo video · Software copyright registration</span>
+          </div>
+        </div>
+        <div class="case__outcome">ISEF regional finalist; admitted to a West-Coast Top 20 engineering school</div>
+      </article>
+
+      <article class="case case--peach" data-direction="stem" data-stage="high">
+        <div class="case__top">
+          <div class="case__ava peach">J</div>
+          <div class="case__head">
+            <span class="case__code">Student J</span>
+            <span class="case__tag">Grade 11 · US BA — Biomedical Engineering</span>
+            <div class="case__pills"><span class="case__pill peach">Faculty 1:1</span></div>
+          </div>
+        </div>
+        <div class="case__body">
+          <h3 class="case__title">LLM-Assisted Early Detection of Rare Diseases</h3>
+          <p class="case__desc">Fine-tuned an open-source LLM on de-identified clinical cases; benchmarked sensitivity and false-positive rates against clinical decision trees.</p>
+          <div class="case__meta">
+            <span>Mentor · Johns Hopkins, Biomedical Informatics</span>
+            <span class="peach">Output · Research paper · IEEE EMBS submission</span>
+          </div>
+        </div>
+        <div class="case__outcome">Under journal review; East-Coast BME Top 20 admit</div>
+      </article>
+
+      <article class="case" data-direction="stem" data-stage="grad">
+        <div class="case__top">
+          <div class="case__ava mint">H</div>
+          <div class="case__head">
+            <span class="case__code">Student H</span>
+            <span class="case__tag">Master's · Applying for PhD</span>
+            <div class="case__pills"><span class="case__pill teal">Faculty 1:1</span></div>
+          </div>
+        </div>
+        <div class="case__body">
+          <h3 class="case__title">Tau Phosphorylation &amp; Alzheimer's Neurodegeneration</h3>
+          <p class="case__desc">Independently completed Western Blot and immunofluorescence to verify how a specific phosphorylation site regulates Tau aggregation.</p>
+          <div class="case__meta">
+            <span>Mentor · Harvard Medical School, Neurodegeneration</span>
+            <span class="peach">Output · Co-authored paper · Top-journal subsidiary submission</span>
+          </div>
+        </div>
+        <div class="case__outcome">Fully funded PhD offers × 2 (including HMS)</div>
+      </article>
+
+      <article class="case case--peach" data-direction="stem" data-stage="high">
+        <div class="case__top">
+          <div class="case__ava peach">A</div>
+          <div class="case__head">
+            <span class="case__code">Student A</span>
+            <span class="case__tag">Grade 12 · US BA — Biology / Bioinformatics</span>
+            <div class="case__pills"><span class="case__pill peach">Faculty 1:1</span></div>
+          </div>
+        </div>
+        <div class="case__body">
+          <h3 class="case__title">Identifying Breast-Cancer Subtypes via Single-Cell RNA-seq</h3>
+          <p class="case__desc">Mastered the Seurat pipeline and processed a public scRNA-seq dataset, using UMAP clustering and DE analysis to identify candidate subtypes.</p>
+          <div class="case__meta">
+            <span>Mentor · Yale, Biostatistics &amp; Genomics</span>
+            <span class="peach">Output · Analysis report · GitHub open-source code · Recommendation</span>
+          </div>
+        </div>
+        <div class="case__outcome">East-Coast Biology Top 10 admit</div>
+      </article>
+
+      <article class="case" data-direction="art" data-stage="high">
+        <div class="case__top">
+          <div class="case__ava mint">X</div>
+          <div class="case__head">
+            <span class="case__code">Student X</span>
+            <span class="case__tag">Grade 11 · US BA — Art History / Cross-Cultural</span>
+            <div class="case__pills"><span class="case__pill teal">Faculty 1:1</span></div>
+          </div>
+        </div>
+        <div class="case__body">
+          <h3 class="case__title">The Poetics of "White": Non-Color Across East &amp; West</h3>
+          <p class="case__desc">Read Song-Yuan literati 'empty space' against Western minimalism (Ryman, Martin) — argued white as medium, space, and vessel of consciousness.</p>
+          <div class="case__meta">
+            <span>Mentor · U Chicago, Art History · Cross-Cultural</span>
+            <span class="peach">Output · 12 000-word paper · Curatorial proposal</span>
+          </div>
+        </div>
+        <div class="case__outcome">TCR submission candidate; admitted to Ivy Art History</div>
+      </article>
+
+      <article class="case case--peach" data-direction="art" data-stage="ug">
+        <div class="case__top">
+          <div class="case__ava peach">T</div>
+          <div class="case__head">
+            <span class="case__code">Student T</span>
+            <span class="case__tag">Rising Junior · US Grad Curation</span>
+            <div class="case__pills"><span class="case__pill peach">Faculty 1:1</span></div>
+          </div>
+        </div>
+        <div class="case__body">
+          <h3 class="case__title">Audience Participation in the Age of Digital Curation</h3>
+          <p class="case__desc">Compared MoMA and Power Station of Art Shanghai as physical-vs-digital dual-track cases; proposed a quantifiable engagement framework.</p>
+          <div class="case__meta">
+            <span>Mentor · Columbia, Art Management</span>
+            <span class="peach">Output · Research report · Museum internship recommendation</span>
+          </div>
+        </div>
+        <div class="case__outcome">Funded US graduate curation offer</div>
+      </article>
+
+      <article class="case" data-direction="stem" data-stage="high">
+        <div class="case__top">
+          <div class="case__ava mint">P</div>
+          <div class="case__head">
+            <span class="case__code">Student P</span>
+            <span class="case__tag">Grade 12 · US BA — Chemistry / Physics</span>
+            <div class="case__pills"><span class="case__pill teal">Faculty 1:1</span></div>
+          </div>
+        </div>
+        <div class="case__body">
+          <h3 class="case__title">Molecular Dynamics of Protein Folding</h3>
+          <p class="case__desc">Set up a 100-ns all-atom simulation in GROMACS to analyze how a specific mutation changes folding pathway and stability.</p>
+          <div class="case__meta">
+            <span>Mentor · MIT, Computational Chemistry</span>
+            <span class="peach">Output · Reproducible simulation code · Research report</span>
+          </div>
+        </div>
+        <div class="case__outcome">East-Coast Chemistry Top 15 admit</div>
+      </article>
+
+      <article class="case case--peach" data-direction="stem" data-stage="high">
+        <div class="case__top">
+          <div class="case__ava peach">N</div>
+          <div class="case__head">
+            <span class="case__code">Student N</span>
+            <span class="case__tag">Grade 12 · US BA — Physics</span>
+            <div class="case__pills"><span class="case__pill peach">Faculty 1:1</span><span class="case__pill">Competition</span></div>
+          </div>
+        </div>
+        <div class="case__body">
+          <h3 class="case__title">NV Centers and the Limits of Quantum Sensing</h3>
+          <p class="case__desc">Theory-first derivation of NV center spin-photon coupling; reproduced the experimental logic of a recent top-journal single-molecule magnetometry study.</p>
+          <div class="case__meta">
+            <span>Mentor · Harvard, Quantum Optics</span>
+            <span class="peach">Output · Theory notes · Review paper · Recommendation</span>
+          </div>
+        </div>
+        <div class="case__outcome">Final offers from Ivy / Caltech physics</div>
+      </article>
+
+      <article class="case" data-direction="stem" data-stage="high">
+        <div class="case__top">
+          <div class="case__ava mint">R</div>
+          <div class="case__head">
+            <span class="case__code">Student R</span>
+            <span class="case__tag">Grade 11 · US BA — Physics / Materials</span>
+            <div class="case__pills"><span class="case__pill teal">Small Class</span><span class="case__pill">Faculty 1:1</span></div>
+          </div>
+        </div>
+        <div class="case__body">
+          <h3 class="case__title">Interlayer Coupling in 2D Magnetic CrI₃</h3>
+          <p class="case__desc">After learning condensed-matter fundamentals, surveyed how CrI₃ switches between antiferromagnetic and ferromagnetic states in the 2D limit.</p>
+          <div class="case__meta">
+            <span>Mentor · Princeton, Experimental Condensed Matter</span>
+            <span class="peach">Output · Review paper · Lab open-house report</span>
+          </div>
+        </div>
+        <div class="case__outcome">RSI physics summer program admit; ISEF finalist</div>
+      </article>
+
+      <article class="case case--peach" data-direction="stem" data-stage="high">
+        <div class="case__top">
+          <div class="case__ava peach">S</div>
+          <div class="case__head">
+            <span class="case__code">Student S</span>
+            <span class="case__tag">Grade 11 · US BA — Food Science</span>
+            <div class="case__pills"><span class="case__pill peach">Custom Tutor</span><span class="case__pill">Faculty 1:1</span></div>
+          </div>
+        </div>
+        <div class="case__body">
+          <h3 class="case__title">The Maillard Reaction: How Temperature Sculpts Flavor</h3>
+          <p class="case__desc">Set up a temperature-controlled home-kitchen experiment to quantify crust color and flavor-compound concentrations across temperature gradients.</p>
+          <div class="case__meta">
+            <span>Mentor · Cornell, Food Science</span>
+            <span class="peach">Output · Lab report · Original recipe handbook · Recommendation</span>
+          </div>
+        </div>
+        <div class="case__outcome">Final admit to Cornell Food Science</div>
+      </article>
+
+      <article class="case" data-direction="humanities" data-stage="ug">
+        <div class="case__top">
+          <div class="case__ava mint">G</div>
+          <div class="case__head">
+            <span class="case__code">Student G</span>
+            <span class="case__tag">Rising Sophomore · US BA — Anthropology</span>
+            <div class="case__pills"><span class="case__pill teal">Faculty 1:1</span></div>
+          </div>
+        </div>
+        <div class="case__body">
+          <h3 class="case__title">Generational Identity at the Family Dining Table</h3>
+          <p class="case__desc">Interviewed 12 three-generation households on New Year's Eve dinners, daily stir-fries, and snack choices — analyzing how food habits transmit and mutate.</p>
+          <div class="case__meta">
+            <span>Mentor · UPenn, Cultural Anthropology</span>
+            <span class="peach">Output · Field notes · 8 000-word paper</span>
+          </div>
+        </div>
+        <div class="case__outcome">Paper published in an undergraduate journal; Anthropology admit</div>
+      </article>
+
+      <article class="case case--peach" data-direction="business" data-stage="high">
+        <div class="case__top">
+          <div class="case__ava peach">E</div>
+          <div class="case__head">
+            <span class="case__code">Student E</span>
+            <span class="case__tag">Grade 12 · US BA — Sports Management / Business</span>
+            <div class="case__pills"><span class="case__pill peach">Faculty 1:1</span><span class="case__pill">Competition</span></div>
+          </div>
+        </div>
+        <div class="case__body">
+          <h3 class="case__title">Value Premium in the NBA Transfer Market</h3>
+          <p class="case__desc">Used 2010–2024 public contract data to regress contract value against per-game contribution and locate over- and under-valued segments.</p>
+          <div class="case__meta">
+            <span>Mentor · MIT Sloan, Sports Analytics</span>
+            <span class="peach">Output · Analysis report · Sloan Sports Analytics Conf. submission</span>
+          </div>
+        </div>
+        <div class="case__outcome">East-Coast Sports Management Top 30 admit</div>
+      </article>
+
+      <article class="case" data-direction="humanities" data-stage="high">
+        <div class="case__top">
+          <div class="case__ava mint">F</div>
+          <div class="case__head">
+            <span class="case__code">Student F</span>
+            <span class="case__tag">Grade 11 · US BA — Urban Studies / Sociology</span>
+            <div class="case__pills"><span class="case__pill teal">Faculty 1:1</span></div>
+          </div>
+        </div>
+        <div class="case__body">
+          <h3 class="case__title">Public Spaces After the Pandemic</h3>
+          <p class="case__desc">Took Shanghai's West Bund as a case; combined GIS heatmaps with on-site observation to analyze post-pandemic shifts in usage intensity and demographics.</p>
+          <div class="case__meta">
+            <span>Mentor · UCL Bartlett, Urban Planning</span>
+            <span class="peach">Output · Field observation · GIS visualization · 8 000-word paper</span>
+          </div>
+        </div>
+        <div class="case__outcome">UK G5 · Urban Studies admit</div>
+      </article>
+
+      <article class="case case--peach" data-direction="humanities" data-stage="high">
+        <div class="case__top">
+          <div class="case__ava peach">I</div>
+          <div class="case__head">
+            <span class="case__code">Student I</span>
+            <span class="case__tag">Grade 12 · US BA — Psychology / Public Policy</span>
+            <div class="case__pills"><span class="case__pill peach">Faculty 1:1</span></div>
+          </div>
+        </div>
+        <div class="case__body">
+          <h3 class="case__title">Default Choice Design and Organ Donation Rates</h3>
+          <p class="case__desc">Combined Thaler's 'Nudge' framework with OECD cross-national data; quantified the gap between opt-in and opt-out regimes and proposed transferable policy.</p>
+          <div class="case__meta">
+            <span>Mentor · Yale, Behavioral Economics · Psychology</span>
+            <span class="peach">Output · 7 000-word paper · Simulated policy proposal</span>
+          </div>
+        </div>
+        <div class="case__outcome">East-Coast Psychology Top 15 admit</div>
+      </article>
+
+      <article class="case" data-direction="stem" data-stage="high">
+        <div class="case__top">
+          <div class="case__ava mint">O</div>
+          <div class="case__head">
+            <span class="case__code">Student O</span>
+            <span class="case__tag">Grade 11 · US BA — Environmental Science</span>
+            <div class="case__pills"><span class="case__pill teal">Faculty 1:1</span><span class="case__pill">Competition</span></div>
+          </div>
+        </div>
+        <div class="case__body">
+          <h3 class="case__title">Dust-Storm Remote Sensing — Optimizing MODIS Algorithms</h3>
+          <p class="case__desc">Trained a classifier on MODIS Level-1B data to detect East Asian spring dust events; found a boundary-misclassification pattern in the existing algorithm.</p>
+          <div class="case__meta">
+            <span>Mentor · U Chicago, Atmospheric &amp; Ocean Science</span>
+            <span class="peach">Output · Processing code · Research report · ISEF submission</span>
+          </div>
+        </div>
+        <div class="case__outcome">ISEF regional finalist; West-Coast Earth Science Top 20 admit</div>
+      </article>
+
+      <article class="case case--peach" data-direction="humanities" data-stage="ug">
+        <div class="case__top">
+          <div class="case__ava peach">Q</div>
+          <div class="case__head">
+            <span class="case__code">Student Q</span>
+            <span class="case__tag">Junior · US Grad Education</span>
+            <div class="case__pills"><span class="case__pill peach">Faculty 1:1</span></div>
+          </div>
+        </div>
+        <div class="case__body">
+          <h3 class="case__title">Flipped Classroom in Chinese K12 Math — A Quasi-Experiment</h3>
+          <p class="case__desc">Quasi-experimental study at two partner schools comparing traditional lecture vs. flipped instruction on conceptual understanding, with SES as a moderator.</p>
+          <div class="case__meta">
+            <span>Mentor · Stanford, Education Research</span>
+            <span class="peach">Output · Experimental design · Data analysis · 14 000-word paper</span>
+          </div>
+        </div>
+        <div class="case__outcome">US Grad Education Top 5 admit</div>
+      </article>
+
+      <article class="case" data-direction="humanities" data-stage="high">
+        <div class="case__top">
+          <div class="case__ava mint">V</div>
+          <div class="case__head">
+            <span class="case__code">Student V</span>
+            <span class="case__tag">Grade 12 · US BA — Environmental / Public Policy</span>
+            <div class="case__pills"><span class="case__pill teal">Faculty 1:1</span></div>
+          </div>
+        </div>
+        <div class="case__body">
+          <h3 class="case__title">China's National Carbon Market vs. EU-ETS Allocation</h3>
+          <p class="case__desc">Compared EU-ETS auction and free-allocation schemes; quantified sources of price volatility in China's pilot phase and proposed a gradual tightening pathway.</p>
+          <div class="case__meta">
+            <span>Mentor · Columbia SIPA, Climate Policy</span>
+            <span class="peach">Output · Policy report · 12 000-word paper · Recommendation</span>
+          </div>
+        </div>
+        <div class="case__outcome">East-Coast Public Policy / Environment Top 15 admit</div>
+      </article>
+
+      <article class="case case--peach" data-direction="business" data-stage="high">
+        <div class="case__top">
+          <div class="case__ava peach">U</div>
+          <div class="case__head">
+            <span class="case__code">Student U</span>
+            <span class="case__tag">Grade 12 · US BA — Financial Engineering / Business</span>
+            <div class="case__pills"><span class="case__pill peach">Faculty 1:1</span><span class="case__pill">Competition</span></div>
+          </div>
+        </div>
+        <div class="case__body">
+          <h3 class="case__title">Hidden Liquidity Provision in HFT Markets</h3>
+          <p class="case__desc">Replicated a maker-taker arbitrage strategy on LOBSTER order-book data; compared PnL distribution across time windows to surface hidden market-making.</p>
+          <div class="case__meta">
+            <span>Mentor · UPenn Wharton, Quantitative Finance</span>
+            <span class="peach">Output · Model code · 7 000-word paper</span>
+          </div>
+        </div>
+        <div class="case__outcome">East-Coast Business / Financial Engineering Top 10 admit</div>
+      </article>
+
+      <article class="case" data-direction="humanities" data-stage="high">
+        <div class="case__top">
+          <div class="case__ava mint" style="font-size:1.05rem; letter-spacing:.02em">JK</div>
+          <div class="case__head">
+            <span class="case__code">Student JK</span>
+            <span class="case__tag">Grade 11 · US BA — Psychology / Public Health</span>
+            <div class="case__pills"><span class="case__pill teal">Faculty 1:1</span></div>
+          </div>
+        </div>
+        <div class="case__body">
+          <h3 class="case__title">Short-Video Use and Adolescent Depression</h3>
+          <p class="case__desc">Online survey (N=320) of 14–18 year-olds with PHQ-9; regressed daily watch time / content type against depression scores.</p>
+          <div class="case__meta">
+            <span>Mentor · Stanford, Adolescent Psychology</span>
+            <span class="peach">Output · Experimental design · Data analysis · Paper · Journal submission</span>
+          </div>
+        </div>
+        <div class="case__outcome">East-Coast Psychology Top 20 admit</div>
+      </article>
+
+      <article class="case case--peach" data-direction="stem" data-stage="high">
+        <div class="case__top">
+          <div class="case__ava peach" style="font-size:1.05rem; letter-spacing:.02em">HL</div>
+          <div class="case__head">
+            <span class="case__code">Student HL</span>
+            <span class="case__tag">Grade 12 · US BA — Sports Medicine / Biology</span>
+            <div class="case__pills"><span class="case__pill peach">Faculty 1:1</span></div>
+          </div>
+        </div>
+        <div class="case__body">
+          <h3 class="case__title">Preventing Achilles Overuse Injury in Long-Distance Runners</h3>
+          <p class="case__desc">Synthesized 25 papers from the past decade; proposed a quantifiable eccentric-training program for amateur runners, cross-validated against the student's own marathon log.</p>
+          <div class="case__meta">
+            <span>Mentor · Stanford Medicine, Sports Medicine</span>
+            <span class="peach">Output · Review paper · Training handbook · Recommendation</span>
+          </div>
+        </div>
+        <div class="case__outcome">West-Coast Sports Medicine / Human Biology Top 15 admit</div>
+      </article>
+
+      <article class="case" data-direction="humanities" data-stage="ug">
+        <div class="case__top">
+          <div class="case__ava mint" style="font-size:1.05rem; letter-spacing:.02em">ZY</div>
+          <div class="case__head">
+            <span class="case__code">Student ZY</span>
+            <span class="case__tag">Rising Senior · US Grad Clinical Psychology</span>
+            <div class="case__pills"><span class="case__pill teal">Faculty 1:1</span></div>
+          </div>
+        </div>
+        <div class="case__body">
+          <h3 class="case__title">Emotional Regulation in Left-Behind Children</h3>
+          <p class="case__desc">Four months of field research and survey work at a Jiangxi village school; applied Bowlby's attachment theory to differences in emotion-regulation strategies under grandparent care.</p>
+          <div class="case__meta">
+            <span>Mentor · Harvard GSE, Child &amp; Adolescent Psychology</span>
+            <span class="peach">Output · Field notes · Quantitative data · 16 000-word paper</span>
+          </div>
+        </div>
+        <div class="case__outcome">US Grad Clinical Psych / Child Development Top 5 admit</div>
+      </article>
+
+      <article class="case case--peach" data-direction="humanities" data-stage="high">
+        <div class="case__top">
+          <div class="case__ava peach" style="font-size:1.05rem; letter-spacing:.02em">AT</div>
+          <div class="case__head">
+            <span class="case__code">Student AT</span>
+            <span class="case__tag">Grade 12 · UK BA — Sports Sociology</span>
+            <div class="case__pills"><span class="case__pill peach">Faculty 1:1</span></div>
+          </div>
+        </div>
+        <div class="case__body">
+          <h3 class="case__title">Gender Dynamics on the Chinese Schoolyard Basketball Court</h3>
+          <p class="case__desc">Observation and semi-structured interviews at three schools; analyzed how female students move through "marginalized → participant → identified" trajectories.</p>
+          <div class="case__meta">
+            <span>Mentor · LSE, Sports &amp; Society</span>
+            <span class="peach">Output · Field observation · 10 000-word paper · Recommendation</span>
+          </div>
+        </div>
+        <div class="case__outcome">UK G5 Sociology / Sports Studies admit</div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <div class="container">
+    <h2>Your story may be<br/>the next one here.</h2>
+    <p>Every path is custom-designed. If you're thinking about your next step — research direction, target application, longer-term plan — tell us.</p>
+    <a href="mailto:joycelyn@pinewood.top?subject=Pinewood%20Cases%20Inquiry" class="btn">Write to Pinewood →</a>
+  </div>
+</section>
+
+<footer class="footer">
+  © <span id="yr"></span> Pinewood Academy ·
+  <a href="mailto:joycelyn@pinewood.top">joycelyn@pinewood.top</a>
+  · WeChat PineWood0502
+</footer>
+
+<script src="cases.js"></script>
+</body>
+</html>
